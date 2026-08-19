@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Backends de visão computacional para fotos de usuário em fundo arbitrário.
+mediapipe>=0.10
+opencv-python>=4.8
