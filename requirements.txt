@@ -1,0 +1,5 @@
+# Núcleo: suficiente para rodar o pipeline, os testes e a demo sintética.
+numpy>=1.24
+pillow>=10.0
+
+# Fotos reais (opcional): pip install -r requirements-cv.txt
