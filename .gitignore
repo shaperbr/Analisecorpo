@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dados sensíveis: NUNCA versionar fotos de usuários
+data/
+fotos/
+uploads/
+*.jpg
+*.jpeg
+*.png
+!docs/assets/*.png
+
+# Saída da demo: regenerável com `analisecorpo demo`
+examples/saida/*
+!examples/saida/.gitkeep
+
+# Ambiente
+.env
+.env.*
